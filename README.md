@@ -1,4 +1,4 @@
-# Files for ICONS 2026
+# Files for MEAD 2026 Course
 
 ### Dependencies
 
